@@ -10,3 +10,8 @@ Hasil Screenshots :
 Bagian NPM : 
 
 ![NPM caca](https://user-images.githubusercontent.com/62317429/76925887-867c3600-690d-11ea-9ddf-87e6aa706629.JPG)
+
+Bagian Node :
+
+![Node](https://user-images.githubusercontent.com/62317429/76925990-c8a57780-690d-11ea-9430-f402f9fbf186.JPG)
+
